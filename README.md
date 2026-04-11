@@ -84,8 +84,4 @@ npm run dev
 - `frontend/src/styles/app.css`
   - Adjust branding, colors, and layout as needed
 
-## Milestone Notes
 
-- Milestone 1 password reset now sends a real SMTP email using the configured Gmail SMTP settings.
-- Milestone 2 penalties are configurable from `app.library.fine-per-day`.
-- Milestone 3 and 4 items are intentionally not implemented yet.
