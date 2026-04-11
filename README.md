@@ -1,6 +1,6 @@
 # Librario
 
-Baseline implementation for Milestone 1 and Milestone 2 of the Library Management project.
+
 
 ## Stack
 
